@@ -1,0 +1,28 @@
+Architectures: amd64 arm64
+Codename: stable
+Components: main
+Date: Thu, 17 Dec 2026 15:25:52 +0000
+Description: APT repository for jazali projects
+Label: jazali
+Origin: jazali
+Suite: stable
+MD5Sum:
+ b4ca4199860348baaaca53823b92188d              711 main/binary-amd64/Packages
+ e8e495e2a99b61aa8165c603fafdd344              508 main/binary-amd64/Packages.gz
+ decab654ec70a199355e5954c9b66a9a              711 main/binary-arm64/Packages
+ acd78c6acc56fe5fa2ceafc795a4c2cc              508 main/binary-arm64/Packages.gz
+SHA1:
+ c7352c08b970407a246023c6d5cbb66d2aef3b23              711 main/binary-amd64/Packages
+ 98229d96fa47bbc8327d4de15183018dfd6246be              508 main/binary-amd64/Packages.gz
+ ca326b97d1d616f058a2fcb11ef0d6a9f073a507              711 main/binary-arm64/Packages
+ d1ab0cca2f561f51f01f4b4f70841ea98eff470b              508 main/binary-arm64/Packages.gz
+SHA256:
+ 08400612e1c9a7b84c31783e90b7b63897cac2660a5f26a916c0a6e56f13e931              711 main/binary-amd64/Packages
+ 6b5ede1cd81c2ea7b1f7c870fa1d60af0eaedfd308d2b4d6dfc1c0c85eec703f              508 main/binary-amd64/Packages.gz
+ 03fb54ff55ad918653dc8084dbc41aa9c5402c57a765e428747444ec48e2bff7              711 main/binary-arm64/Packages
+ a9eee9080b2ea8c38a83bac30c71c36565a8c4d12abfe64b5d35ca98fc50140e              508 main/binary-arm64/Packages.gz
+SHA512:
+ 40155ef968687f816e6c0a0a16a6c322744aa1100c8b783a98f225e6f0d80faa37dd3cad2fd6c32530747578251bb8265f843079ef8f0a9888b322061838b252              711 main/binary-amd64/Packages
+ 82a917be9499d4304170a0403eccc860f372900d820bc4c90e7cdb8d506ae60532cbe494405b5043e50ed0775ea3b744cf89b81c4a4bf03ea230fd4a032b4297              508 main/binary-amd64/Packages.gz
+ 2e7817229d375cda1b81787b48ad26c9664b899054b79b8e28769162e04cbf3331e2d50cd0ffabd7d5c1d8fe402af2e5093f300a8d09ed1d95745b97e44d2f11              711 main/binary-arm64/Packages
+ 88781cb0d0611c658fdcd0e82552399236ceb31cccaba3d62de8f8fa9e722ac0bb5954be2996c74125d2717629102bdb9c155d14eb44806bbcef0ad670317e0b              508 main/binary-arm64/Packages.gz

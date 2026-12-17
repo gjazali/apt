@@ -1,0 +1,19 @@
+Package: prison
+Version: 1.0.0
+Architecture: amd64
+Maintainer: G.A. Jazali <jazali@apt.jazali.net>
+Installed-Size: 27430
+Recommends: nfs-kernel-server, nftables
+Filename: pool/main/p/prison/prison_1.0.0_amd64.deb
+Size: 16095328
+MD5sum: ffa5568fd25b33b19845e35c37e20ff1
+SHA1: 87340111cae48f4320831008794ae45ec484e4ea
+SHA256: 862ac35e0e3f6b97b218f9d89f8ed413428987dd1112d49f0bbe1e0a0a1d0818
+Section: devel
+Priority: optional
+Homepage: https://github.com/gjazali/prison
+Description: Run processes in a per-project micro-VM, isolated from your machine
+ Prison automates micro-VM maintenance, coding session management, file
+ mounts, egress rules, checkpoints, and credentials handling using
+ Firecracker on Linux.
+
