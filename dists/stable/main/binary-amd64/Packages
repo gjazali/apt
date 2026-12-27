@@ -36,3 +36,22 @@ Description: Run processes in a per-project micro-VM, isolated from your machine
  mounts, egress rules, checkpoints, and credentials handling using
  Firecracker on Linux.
 
+Package: prison
+Version: 1.0.2
+Architecture: amd64
+Maintainer: G.A. Jazali <jazali@apt.jazali.net>
+Installed-Size: 28356
+Recommends: nfs-kernel-server, nftables
+Filename: pool/main/p/prison/prison_1.0.2_amd64.deb
+Size: 16437700
+MD5sum: 1f73ea0e5da5ef188aad1bb90031c29a
+SHA1: 297f53a0f98501ceafcc9373d8b5614cd1d01b3b
+SHA256: 5a4ab043dae7c71d17d828974b46a652d6ed9c199536f26fff99dff50059dcce
+Section: devel
+Priority: optional
+Homepage: https://github.com/gjazali/prison
+Description: Run processes in a per-project micro-VM, isolated from your machine
+ Prison automates micro-VM maintenance, coding session management, file
+ mounts, egress rules, checkpoints, and credentials handling using
+ Firecracker on Linux.
+
